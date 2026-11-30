@@ -32,6 +32,20 @@ toldot/                       Toldot kit files
   toldot-full-reading.mp3                (12:42, all 106 verses)
   extras/                   Nine one-page PDFs
 images/toldot-illustration.png      Artwork shown on the Toldot page (cropped from the illustration extra: Isaac blesses Jacob, Genesis 27:18-29)
+vayetzei.html                 Parashat Vayetzei page (fourth portion, added November 29, 2026)
+vayetzei/                     Vayetzei kit files
+  vayetzei-reading-large-print.pdf       (17 pages, pointed Hebrew)
+  vayetzei-reading-compact-print.pdf     (7 pages, print version)
+  vayetzei-full-reading.mp3              (16:39, all 148 verses)
+  extras/                   Nine one-page PDFs
+images/vayetzei-illustration.png    Artwork shown on the Vayetzei page (Jacob dreams of the ladder, Genesis 28:11-12)
+vayishlach.html               Parashat Vayishlach page (fifth portion, added November 29, 2026)
+vayishlach/                   Vayishlach kit files
+  vayishlach-reading-large-print.pdf     (17 pages, pointed Hebrew)
+  vayishlach-reading-compact-print.pdf   (7 pages, print version)
+  vayishlach-full-reading.mp3            (16:41, all 153 verses)
+  extras/                   Nine one-page PDFs
+images/vayishlach-illustration.png  Artwork shown on the Vayishlach page (Jacob wrestles at the river, Genesis 32:25-29)
 
 How to publish it free (Cloudflare Pages)
 ------------------------------------------
@@ -58,6 +72,6 @@ Notes
   Jerusalem on November 5, 2026. From Chayei Sara
   onward, kits follow the updated format: quiz in Hebrew, word
   meanings as sketches, Jerusalem candle-lighting times.
-- Total size of this package: about 17 MB. Largest single file is
-  the audio at about 7 MB — well under Cloudflare Pages' 25 MB
-  per-file limit. No bandwidth cap applies to static files.
+- Total size of this package: about 77 MB uncompressed (about 76 MB as a zip).
+  Largest single file is the audio at about 7 MB — well under Cloudflare
+  Pages' 25 MB per-file limit. No bandwidth cap applies to static files.
