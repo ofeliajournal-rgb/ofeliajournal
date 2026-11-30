@@ -32,6 +32,27 @@ toldot/                       Toldot kit files
   toldot-full-reading.mp3                (12:42, all 106 verses)
   extras/                   Nine one-page PDFs
 images/toldot-illustration.png      Artwork shown on the Toldot page (cropped from the illustration extra: Isaac blesses Jacob, Genesis 27:18-29)
+bereshit.html                 Parashat Bereshit page (first portion, added November 30, 2026)
+bereshit/                     Bereshit kit files
+  bereshit-reading-large-print.pdf       (17 pages, pointed Hebrew)
+  bereshit-reading-compact-print.pdf     (7 pages, print version)
+  bereshit-full-reading.mp3              (16:03, all 146 verses)
+  extras/                   Nine one-page PDFs
+images/bereshit-illustration.png    Artwork shown on the Bereshit page (the created world: sun, moon and stars, birds, animals and fish, Genesis 1:1-25)
+noach.html                    Parashat Noach page (second portion, added November 30, 2026)
+noach/                        Noach kit files
+  noach-reading-large-print.pdf          (17 pages, pointed Hebrew)
+  noach-reading-compact-print.pdf        (7 pages, print version)
+  noach-full-reading.mp3                 (15:36, all 153 verses)
+  extras/                   Nine one-page PDFs
+images/noach-illustration.png       Artwork shown on the Noach page (the dove returns with an olive leaf under God's rainbow, Genesis 8:11; 9:12-13)
+lech-lecha.html               Parashat Lech Lecha page (third portion, added November 30, 2026)
+lech-lecha/                   Lech Lecha kit files
+  lech-lecha-reading-large-print.pdf     (15 pages, pointed Hebrew)
+  lech-lecha-reading-compact-print.pdf   (6 pages, print version)
+  lech-lecha-full-reading.mp3            (14:41, all 126 verses)
+  extras/                   Nine one-page PDFs
+images/lech-lecha-illustration.png  Artwork shown on the Lech Lecha page (Abram looks up at the stars, Genesis 15:5)
 vayetzei.html                 Parashat Vayetzei page (fourth portion, added November 29, 2026)
 vayetzei/                     Vayetzei kit files
   vayetzei-reading-large-print.pdf       (17 pages, pointed Hebrew)
@@ -72,6 +93,6 @@ Notes
   Jerusalem on November 5, 2026. From Chayei Sara
   onward, kits follow the updated format: quiz in Hebrew, word
   meanings as sketches, Jerusalem candle-lighting times.
-- Total size of this package: about 77 MB uncompressed (about 76 MB as a zip).
+- Total size of this package: about 118 MB uncompressed (about 113 MB as a zip).
   Largest single file is the audio at about 7 MB — well under Cloudflare
   Pages' 25 MB per-file limit. No bandwidth cap applies to static files.
