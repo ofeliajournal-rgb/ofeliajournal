@@ -67,6 +67,35 @@ vayishlach/                   Vayishlach kit files
   vayishlach-full-reading.mp3            (16:41, all 153 verses)
   extras/                   Nine one-page PDFs
 images/vayishlach-illustration.png  Artwork shown on the Vayishlach page (Jacob wrestles at the river, Genesis 32:25-29)
+vayeshev.html                 Parashat Vayeshev page (ninth portion, added December 5, 2026)
+vayeshev/                     Vayeshev kit files
+  vayeshev-reading-large-print.pdf       (13 pages, pointed Hebrew)
+  vayeshev-reading-compact-print.pdf     (6 pages, print version)
+  vayeshev-full-reading.mp3              (13:01, all 112 verses)
+  extras/                   Nine one-page PDFs
+images/vayeshev-illustration.png    Artwork shown on the Vayeshev page (Joseph in his coat of many colors among his brothers in the field, Genesis 37:3-11)
+miketz.html                   Parashat Miketz page (tenth portion, added December 5, 2026 — a week early, under the new timeline)
+miketz/                       Miketz kit files
+  miketz-reading-large-print.pdf         (18 pages, pointed Hebrew)
+  miketz-reading-compact-print.pdf       (7 pages, print version)
+  miketz-full-reading.mp3                (18:34, all 146 verses)
+  extras/                   Nine one-page PDFs
+images/miketz-illustration.png      Artwork shown on the Miketz page (Joseph before Pharaoh, with the fat and thin cows by the Nile, Genesis 41:25-30)
+
+vayigash.html                 Parashat Vayigash page (eleventh portion, added December 14, 2026)
+vayigash/                     Vayigash kit files
+  vayigash-reading-large-print.pdf   (13 pages, pointed Hebrew)
+  vayigash-reading-compact-print.pdf  (5 pages, print version)
+  vayigash-full-reading.mp3           (13:40, all 106 verses)
+  extras/                   Nine one-page PDFs
+images/vayigash-illustration.png Artwork shown on the Vayigash page (Joseph embraces Jacob in Goshen, Genesis 46:29)
+vayechi.html                  Parashat Vayechi page (twelfth portion, added December 18, 2026)
+vayechi/                      Vayechi kit files
+  vayechi-reading-large-print.pdf    (11 pages, pointed Hebrew)
+  vayechi-reading-compact-print.pdf  (5 pages, print version)
+  vayechi-full-reading.mp3           (10:43, all 85 verses)
+  extras/                   Nine one-page PDFs
+images/vayechi-illustration.png  Artwork shown on the Vayechi page (Jacob blesses his twelve sons, Genesis 49:1-28)
 
 How to publish it free (Cloudflare Pages)
 ------------------------------------------
