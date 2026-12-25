@@ -1,125 +1,48 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parashat HaShavua — Weekly Torah Portion</title>
-<style>
-  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #17102B; color: #F5EAD6; }
-  header { text-align: center; padding: 48px 20px 28px; }
-  header .mark { font-size: 42px; }
-  h1 { color: #D9A441; font-size: 2em; margin: 12px 0 6px; letter-spacing: 0.02em; }
-  .subtitle { color: #B8A98F; font-size: 1.1em; }
-  main { max-width: 720px; margin: 0 auto; padding: 10px 20px 60px; }
-  p.intro { line-height: 1.7; font-size: 1.05em; }
-  h2 { color: #D9A441; border-bottom: 1px solid #2C1A4D; padding-bottom: 8px; margin-top: 40px; }
-  .portion { background: #2C1A4D; border: 1px solid #D9A441; border-radius: 12px; padding: 22px 24px; margin: 18px 0; }
-  .portion h3 { margin: 0 0 6px; font-size: 1.4em; }
-  .portion h3 a { color: #F5EAD6; text-decoration: none; }
-  .portion h3 a:hover { color: #D9A441; }
-  .portion .meta { color: #B8A98F; margin: 0 0 10px; }
-  .portion p { line-height: 1.6; margin: 0; }
-  .coming { background: #1d1436; border: 1px dashed #B8A98F; border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
-  .coming h3 { margin: 0 0 6px; color: #B8A98F; }
-  .coming p { color: #B8A98F; line-height: 1.6; margin: 0; }
-  footer { text-align: center; color: #B8A98F; padding: 0 20px 40px; font-size: 0.9em; line-height: 1.6; }
-  a { color: #D9A441; }
-</style>
-</head>
-<body>
-<header>
-  <div class="mark">🌙</div>
-  <h1>Parashat HaShavua</h1>
-  <div class="subtitle">The Weekly Torah Portion — in Hebrew, to read, to listen, to learn</div>
-</header>
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>יומן תורה — פרשת השבוע</title><style>
+:root{--cream:#FCFAF5;--sky:#8AB4CC;--ochre:#E4C17A;--sage:#8CA384;--slate:#2F556E;--ink:#243036}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.8}
+.hero{background:linear-gradient(180deg,#cfe3ee 0,var(--sky) 45%,#f3e2b8 78%,var(--cream) 100%);text-align:center;padding:56px 20px 30px;position:relative;overflow:hidden}
+.hero h1{font-size:3.2rem;color:var(--slate);margin:.1em 0}.kicker{letter-spacing:.15em;color:var(--slate)}
+.sub{font-size:1.25rem}.hills{display:block;width:100%;height:90px;margin-top:18px}
+main{max-width:820px;margin:0 auto;padding:24px 22px 64px}h2{color:var(--slate);border-bottom:2px solid var(--ochre);padding-bottom:6px;margin-top:44px}
+.btn{display:inline-block;background:var(--slate);color:#fff;text-decoration:none;padding:12px 28px;border-radius:28px;margin:6px;font-size:1.1rem}
+.btn.alt{background:#fff;color:var(--slate);border:2px solid var(--sage)}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
+.book,.card{background:#fff;border:2px solid var(--ochre);border-radius:18px;padding:18px;text-align:center}
+.book{font-size:1.4rem;color:var(--slate)}.book small{display:block;font-size:.85rem;color:var(--ink)}
+.portion{background:#fff;border:1px solid #e8dfc9;border-inline-start:6px solid var(--sage);border-radius:14px;padding:16px 20px;margin:14px 0}
+.portion a{color:var(--slate);font-size:1.3rem;text-decoration:none}.meta{color:#5a6b5a}
+.current{border-color:var(--ochre);background:#fffaf0}
+.extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:0;list-style:none}
+.extras a{display:block;background:#fff;border:2px solid #dfe8d8;border-radius:16px;padding:16px;text-align:center;color:var(--slate);text-decoration:none}
+figure{text-align:center}figure img{max-width:100%;border-radius:18px;border:3px solid var(--ochre)}
+audio{width:100%}footer{text-align:center;color:#5a6b5a;padding:30px}
+@media(max-width:600px){.hero h1{font-size:2.4rem}.btn{display:block}}
+</style></head><body>
+<header class="hero"><div class="kicker">פרשת השבוע · ספר עיון</div><h1>יומן תורה</h1>
+<div class="sub">ללמוד בשמחה, בעברית — לקרוא, להאזין, להדפיס ולקלסר</div>
+<p><a class="btn" href="shemot.html">פרשת שמות — השבוע</a><a class="btn alt" href="#calendar">לוח שנה</a></p><svg class="hills" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 Q200,20 420,60 T1000,45 L1000,100 L0,100 Z" fill="#8CA384" opacity=".75"/><path d="M0,85 Q300,45 600,80 T1000,70 L1000,100 L0,100 Z" fill="#8CA384"/></svg></header>
 <main>
-  <p class="intro">Each week, this site gathers the weekly Torah portion: the Hebrew text to read on screen or print, a full Hebrew audio reading, and one-page extras for learning and discussion. New portions are added every Friday.</p>
-
-  <h2>Portions</h2>
-
-  <div class="portion">
-    <h3><a href="bereshit.html">Parashat Bereshit — פרשת בראשית</a></h3>
-    <p class="meta">Shabbat, October 10, 2026 &middot; Genesis 1:1&ndash;6:8 &middot; 146 verses</p>
-    <p>God creates the heaven and the earth, the Garden of Eden, and the generations from Adam to Noah. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="noach.html">Parashat Noach — פרשת נח</a></h3>
-    <p class="meta">Shabbat, October 17, 2026 &middot; Genesis 6:9&ndash;11:32 &middot; 153 verses</p>
-    <p>Noah builds the ark, the flood covers the earth, and the dove brings back an olive leaf under God&rsquo;s rainbow. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="lech-lecha.html">Parashat Lech Lecha — פרשת לך־לך</a></h3>
-    <p class="meta">Shabbat, October 24, 2026 &middot; Genesis 12:1&ndash;17:27 &middot; 126 verses</p>
-    <p>Abram leaves his father&rsquo;s house, is promised children as many as the stars, and becomes Abraham. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayera.html">Parashat Vayera — פרשת וירא</a></h3>
-    <p class="meta">Shabbat, October 31, 2026 &middot; Genesis 18:1&ndash;22:24 &middot; 147 verses</p>
-    <p>Abraham welcomes three visitors at Mamre, Sarah laughs, Sodom and Gomorrah, and the binding of Isaac. Reading PDFs, full audio, and nine one-page extras.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="chayei-sara.html">Parashat Chayei Sara — פרשת חיי שרה</a></h3>
-    <p class="meta">Shabbat, November 7, 2026 &middot; Genesis 23:1&ndash;25:18 &middot; 105 verses</p>
-    <p>Sarah is buried in the cave of Machpelah, and Rebekah is found at the well for Isaac. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="toldot.html">Parashat Toldot — פרשת תולדות</a></h3>
-    <p class="meta">Shabbat, November 14, 2026 &middot; Genesis 25:19&ndash;28:9 &middot; 106 verses</p>
-    <p>Esau trades his birthright for lentil stew, Jacob receives Isaac's blessing, and Isaac names a well Rehoboth — "room" — because at last there is space for everyone. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayetzei.html">Parashat Vayetzei — פרשת ויצא</a></h3>
-    <p class="meta">Shabbat, November 21, 2026 &middot; Genesis 28:10&ndash;32:3 &middot; 148 verses</p>
-    <p>Jacob dreams of a ladder reaching to heaven, works for Laban, and marries Leah and Rachel. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayishlach.html">Parashat Vayishlach — פרשת וישלח</a></h3>
-    <p class="meta">Shabbat, November 28, 2026 &middot; Genesis 32:4&ndash;36:43 &middot; 153 verses</p>
-    <p>Jacob wrestles through the night and is named Israel, then meets his brother Esau in peace. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayeshev.html">Parashat Vayeshev — פרשת וישב</a></h3>
-    <p class="meta">Shabbat, December 5, 2026 &middot; Genesis 37:1&ndash;40:23 &middot; 112 verses</p>
-    <p>Joseph dreams dreams and wears a coat of many colors; his brothers sell him, and in Egypt he rises in Potiphar&rsquo;s house and interprets dreams in prison. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="miketz.html">Parashat Miketz — פרשת מקץ</a></h3>
-    <p class="meta">Shabbat, December 12, 2026 &middot; Genesis 41:1&ndash;44:17 &middot; 146 verses</p>
-    <p>Pharaoh dreams of fat cows and thin cows, and Joseph rises to rule Egypt — then his brothers come to buy grain and do not recognize him. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayigash.html">Parashat Vayigash — פרשת ויגש</a></h3>
-    <p class="meta">Shabbat, December 19, 2026 &middot; Genesis 44:18&ndash;47:27 &middot; 106 verses</p>
-    <p>Judah pleads for Benjamin, Joseph reveals himself to his brothers, and Jacob comes down to Egypt — father and son embrace in Goshen. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="vayechi.html">Parashat Vayechi — פרשת ויחי</a></h3>
-    <p class="meta">Shabbat, December 26, 2026 &middot; Genesis 47:28&ndash;50:26 &middot; 85 verses</p>
-    <p>Jacob blesses Ephraim and Manasseh with crossed hands, blesses his twelve sons, and is buried in Machpelah; Joseph comforts his brothers, and Genesis ends waiting for the Exodus. Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <div class="portion">
-    <h3><a href="shemot.html">Parashat Shemot — פרשת שמות</a></h3>
-    <p class="meta">Shabbat, January 2, 2027 &middot; Exodus 1:1&ndash;6:1 &middot; 124 verses</p>
-    <p>Israel is enslaved in Egypt, baby Moses is hidden in a basket on the Nile, and at the burning bush God calls Moses to stand before Pharaoh: &ldquo;Let My people go.&rdquo; Reading PDFs, full audio, and nine one-page extras — quiz in Hebrew, word meanings as sketches, Jerusalem candle-lighting times.</p>
-  </div>
-
-  <h2>About this site</h2>
-  <p class="intro">The reading PDFs carry the pointed Hebrew text. The audio is read from unpointed text, verse by verse. Everything here is shared freely, for learning Torah in Hebrew.</p>
-</main>
-<footer>
-  Parashat HaShavua &middot; New portions every Friday
-</footer>
-</body>
-</html>
+<section class="portion current"><a href="shemot.html">פרשת שמות</a><div class="meta">שבת 2.1.2027 · שמות א׳:א׳–ו׳:א׳ · 124 פסוקים</div>
+<p>ישראל משועבדים במצרים, משה התינוק בתיבה על היאור, והסנה הבוער. קריאה, האזנה מלאה ותשעה דפים ללימוד. הדלקת נרות בירושלים.</p></section>
+<h2>חמישה חומשי תורה</h2><div class="books">
+<div class="book">בראשית<small>הושלם ✓ 12 פרשות</small></div><div class="book">שמות<small>מתחיל עכשיו</small></div>
+<div class="book">ויקרא<small>בקרוב</small></div><div class="book">במדבר<small>בקרוב</small></div><div class="book">דברים<small>בקרוב</small></div></div>
+<h2>ספר בראשית</h2><div class="portion"><a href="bereshit.html">פרשת בראשית</a><div class="meta">שבת 10.10.2026 · בראשית א׳:א׳–ו׳:ח׳ · 146 פסוקים</div></div>
+<div class="portion"><a href="noach.html">פרשת נח</a><div class="meta">שבת 17.10.2026 · בראשית ו׳:ט׳–י״א:ל״ב · 153 פסוקים</div></div>
+<div class="portion"><a href="lech-lecha.html">פרשת לך־לך</a><div class="meta">שבת 24.10.2026 · בראשית י״ב:א׳–י״ז:כ״ז · 126 פסוקים</div></div>
+<div class="portion"><a href="vayera.html">פרשת וירא</a><div class="meta">שבת 31.10.2026 · בראשית י״ח:א׳–כ״ב:כ״ד · 147 פסוקים</div></div>
+<div class="portion"><a href="chayei-sara.html">פרשת חיי שרה</a><div class="meta">שבת 7.11.2026 · בראשית כ״ג:א׳–כ״ה:י״ח · 105 פסוקים</div></div>
+<div class="portion"><a href="toldot.html">פרשת תולדות</a><div class="meta">שבת 14.11.2026 · בראשית כ״ה:י״ט–כ״ח:ט׳ · 106 פסוקים</div></div>
+<div class="portion"><a href="vayetzei.html">פרשת ויצא</a><div class="meta">שבת 21.11.2026 · בראשית כ״ח:י׳–ל״ב:ג׳ · 148 פסוקים</div></div>
+<div class="portion"><a href="vayishlach.html">פרשת וישלח</a><div class="meta">שבת 28.11.2026 · בראשית ל״ב:ד׳–ל״ו:מ״ג · 153 פסוקים</div></div>
+<div class="portion"><a href="vayeshev.html">פרשת וישב</a><div class="meta">שבת 5.12.2026 · בראשית ל״ז:א׳–מ׳:כ״ג · 112 פסוקים</div></div>
+<div class="portion"><a href="miketz.html">פרשת מקץ</a><div class="meta">שבת 12.12.2026 · בראשית מ״א:א׳–מ״ד:י״ז · 146 פסוקים</div></div>
+<div class="portion"><a href="vayigash.html">פרשת ויגש</a><div class="meta">שבת 19.12.2026 · בראשית מ״ד:י״ח–מ״ז:כ״ז · 106 פסוקים</div></div>
+<div class="portion"><a href="vayechi.html">פרשת ויחי</a><div class="meta">שבת 26.12.2026 · בראשית מ״ז:כ״ח–נ׳:כ״ו · 85 פסוקים</div></div>
+<h2 id="calendar">לוח שנה</h2><div class="card"><p>הפרשה של השבוע: <a href="shemot.html">פרשת שמות</a> · שבת 2.1.2027</p>
+<p>כל פרשה מתפרסמת שבוע לפני שבת שלה. חלוקה יומית לפסוקים — בקרוב.</p></div>
+<h2>איך משתמשים?</h2><div class="card"><p><b>במחשב:</b> פותחים את פרשת השבוע, מאזינים, מורידים PDF ודפים.</p>
+<p><b>בעולם האמיתי:</b> מדפיסים, מכניסים לקלסר, צובעים, עונים על החידון ולומדים מילים.</p></div>
+</main><footer>יומן תורה · פרשה חדשה בכל יום שישי · הדלקת נרות לפי ירושלים</footer></body></html>
